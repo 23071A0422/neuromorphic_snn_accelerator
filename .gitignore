@@ -1,0 +1,12 @@
+# Simulation junk
+*.vcd
+*.vvp
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+brian_debug_*.log
+
+# OS files
+.DS_Store
