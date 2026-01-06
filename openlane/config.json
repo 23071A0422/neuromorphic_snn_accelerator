@@ -1,0 +1,21 @@
+{
+    "DESIGN_NAME": "top",
+    "VERILOG_FILES": [
+        "dir::../rtl/lif_neuron.v",
+        "dir::../rtl/synapse_array.v",
+        "dir::../rtl/stdp_engine.v",
+        "dir::../rtl/event_router.v",
+        "dir::../rtl/top.v"
+    ],
+    "CLOCK_PORT": "i_clk",
+    "CLOCK_PERIOD": 20.0,
+    "DESIGN_IS_CORE": 0,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 500 500",
+    "FP_PDN_CORE_RING": 0,
+    "RT_MAX_LAYER": "met4",
+    "SYNTH_MAX_FANOUT": 10,
+    "PL_TARGET_DENSITY": 0.45,
+    "RUN_LVS": 0,
+    "RUN_MAGIC": 0
+}
